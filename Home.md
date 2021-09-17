@@ -1,1 +1,1 @@
-Welcome to the semcOS wiki!
+Welcome to the Salo wiki!
