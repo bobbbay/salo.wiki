@@ -1,0 +1,3 @@
+Welcome to the Salo wiki!
+
+ * [[https://github.com/semc-labs/Salo/blob/master/CONTRIBUTING.org][Contributing to Salo]]
